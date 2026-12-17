@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="HV" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="13.89" color="1,0,0"/>
+    <vType id="CAV" accel="2.6" decel="4.5" sigma="0.0" length="5.0" minGap="2.0" maxSpeed="13.89" color="0,1,0"/>
+    <route id="route_WE" edges="E0 E1 E6"/>
+    <route id="route_EW" edges="-E6 -E1 -E0"/>
+    <route id="route_NS_J1" edges="-E2 E3"/>
+    <route id="route_SN_J1" edges="-E3 E2"/>
+    <route id="route_NS_J2" edges="-E4 E5"/>
+    <route id="route_SN_J2" edges="-E5 E4"/>
+    <vehicle id="HV_0" type="HV" route="route_WE" depart="0.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_0" type="CAV" route="route_EW" depart="1.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_1" type="CAV" route="route_NS_J1" depart="2.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_2" type="CAV" route="route_SN_J1" depart="3.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_1" type="HV" route="route_NS_J2" depart="4.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_2" type="HV" route="route_SN_J2" depart="5.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_3" type="HV" route="route_WE" depart="6.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_3" type="CAV" route="route_EW" depart="7.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_4" type="CAV" route="route_NS_J1" depart="8.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_5" type="CAV" route="route_SN_J1" depart="9.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_6" type="CAV" route="route_NS_J2" depart="10.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_7" type="CAV" route="route_SN_J2" depart="11.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_8" type="CAV" route="route_WE" depart="12.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_9" type="CAV" route="route_EW" depart="13.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_4" type="HV" route="route_NS_J1" depart="14.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_10" type="CAV" route="route_SN_J1" depart="15.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_11" type="CAV" route="route_NS_J2" depart="16.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_12" type="CAV" route="route_SN_J2" depart="17.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_5" type="HV" route="route_WE" depart="18.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_13" type="CAV" route="route_EW" depart="19.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_6" type="HV" route="route_NS_J1" depart="20.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_7" type="HV" route="route_SN_J1" depart="21.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_14" type="CAV" route="route_NS_J2" depart="22.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_15" type="CAV" route="route_SN_J2" depart="23.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_8" type="HV" route="route_WE" depart="24.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_16" type="CAV" route="route_EW" depart="25.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_17" type="CAV" route="route_NS_J1" depart="26.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_18" type="CAV" route="route_SN_J1" depart="27.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_9" type="HV" route="route_NS_J2" depart="28.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_10" type="HV" route="route_SN_J2" depart="29.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_11" type="HV" route="route_WE" depart="30.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_12" type="HV" route="route_EW" depart="31.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_19" type="CAV" route="route_NS_J1" depart="32.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_13" type="HV" route="route_SN_J1" depart="33.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_20" type="CAV" route="route_NS_J2" depart="34.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_21" type="CAV" route="route_SN_J2" depart="35.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_14" type="HV" route="route_WE" depart="36.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_15" type="HV" route="route_EW" depart="37.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_16" type="HV" route="route_NS_J1" depart="38.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_22" type="CAV" route="route_SN_J1" depart="39.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_17" type="HV" route="route_NS_J2" depart="40.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_23" type="CAV" route="route_SN_J2" depart="41.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_24" type="CAV" route="route_WE" depart="42.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_25" type="CAV" route="route_EW" depart="43.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_26" type="CAV" route="route_NS_J1" depart="44.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_27" type="CAV" route="route_SN_J1" depart="45.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_28" type="CAV" route="route_NS_J2" depart="46.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_29" type="CAV" route="route_SN_J2" depart="47.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_18" type="HV" route="route_WE" depart="48.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_30" type="CAV" route="route_EW" depart="49.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_31" type="CAV" route="route_NS_J1" depart="50.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_32" type="CAV" route="route_SN_J1" depart="51.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_33" type="CAV" route="route_NS_J2" depart="52.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_19" type="HV" route="route_SN_J2" depart="53.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_20" type="HV" route="route_WE" depart="54.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_21" type="HV" route="route_EW" depart="55.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_34" type="CAV" route="route_NS_J1" depart="56.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_22" type="HV" route="route_SN_J1" depart="57.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_35" type="CAV" route="route_NS_J2" depart="58.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_36" type="CAV" route="route_SN_J2" depart="59.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_23" type="HV" route="route_WE" depart="60.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_24" type="HV" route="route_EW" depart="61.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_37" type="CAV" route="route_NS_J1" depart="62.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_25" type="HV" route="route_SN_J1" depart="63.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_26" type="HV" route="route_NS_J2" depart="64.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_27" type="HV" route="route_SN_J2" depart="65.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_38" type="CAV" route="route_WE" depart="66.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_39" type="CAV" route="route_EW" depart="67.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_40" type="CAV" route="route_NS_J1" depart="68.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_41" type="CAV" route="route_SN_J1" depart="69.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_42" type="CAV" route="route_NS_J2" depart="70.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_28" type="HV" route="route_SN_J2" depart="71.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_29" type="HV" route="route_WE" depart="72.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_43" type="CAV" route="route_EW" depart="73.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_30" type="HV" route="route_NS_J1" depart="74.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_44" type="CAV" route="route_SN_J1" depart="75.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_31" type="HV" route="route_NS_J2" depart="76.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_45" type="CAV" route="route_SN_J2" depart="77.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_46" type="CAV" route="route_WE" depart="78.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_47" type="CAV" route="route_EW" depart="79.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_48" type="CAV" route="route_NS_J1" depart="80.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_49" type="CAV" route="route_SN_J1" depart="81.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_50" type="CAV" route="route_NS_J2" depart="82.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_32" type="HV" route="route_SN_J2" depart="83.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_51" type="CAV" route="route_WE" depart="84.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_52" type="CAV" route="route_EW" depart="85.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_33" type="HV" route="route_NS_J1" depart="86.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_53" type="CAV" route="route_SN_J1" depart="87.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_54" type="CAV" route="route_NS_J2" depart="88.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_55" type="CAV" route="route_SN_J2" depart="89.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_56" type="CAV" route="route_WE" depart="90.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_34" type="HV" route="route_EW" depart="91.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_35" type="HV" route="route_NS_J1" depart="92.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_57" type="CAV" route="route_SN_J1" depart="93.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_58" type="CAV" route="route_NS_J2" depart="94.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_59" type="CAV" route="route_SN_J2" depart="95.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_36" type="HV" route="route_WE" depart="96.0" departLane="best" departSpeed="max"/>
+    <vehicle id="CAV_60" type="CAV" route="route_EW" depart="97.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_37" type="HV" route="route_NS_J1" depart="98.0" departLane="best" departSpeed="max"/>
+    <vehicle id="HV_38" type="HV" route="route_SN_J1" depart="99.0" departLane="best" departSpeed="max"/>
+</routes>
